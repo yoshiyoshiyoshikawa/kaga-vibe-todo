@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todoアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>マイTodoリスト</h1>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="todoInput" 
+                        class="todo-input" 
+                        placeholder="新しいタスクを入力してください"
+                        aria-label="新しいタスク"
+                    >
+                    <button id="addBtn" class="add-btn">追加</button>
+                </div>
+            </section>
+
+            <section class="list-section">
+                <ul id="todoList" class="todo-list">
+                    <!-- Todoアイテムがここに追加されます -->
+                </ul>
+            </section>
+
+            <div id="emptyState" class="empty-state">
+                <p>タスクがまだありません</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
